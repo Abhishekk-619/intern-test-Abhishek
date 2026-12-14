@@ -21,7 +21,7 @@ This document records how AI tooling was used during this project, in accordance
 | REVIEW.md | AI generated findings; severity ordering reviewed manually |
 | README.md | AI generated; test results filled in after actual pytest run |
 
-## Key Prompts Used (paraphrased)
+## Key Prompts Used
 
 1. *"Build a lightweight RAG assistant that answers questions about this course guide using TF-IDF retrieval and an optional Gemini API call. It must decline unsupported questions at the retrieval layer, not just via LLM prompt."*
 2. *"Write a FastAPI app wrapping the assistant with a /ask endpoint, a /health check, and an optional /extension eligibility check. Add a minimal HTML chat UI."*
